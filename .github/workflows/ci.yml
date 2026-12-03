@@ -9,14 +9,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out the code
-        uses: actions/checkout@v4
-        run: echo "checked out"
+        uses: actions/checkout@v5
 
       - name: Run the unit tests
         run: python3 -m unittest discover -s tests -v
 
       - name: Print the stock report
-        run: bash scripts/stock-report.sh data/stocks.csv
+        run: bash scripts/stock-report.sh data/stock.csv
 
       - name: Build the image
         run: docker build -t inventory-tool .

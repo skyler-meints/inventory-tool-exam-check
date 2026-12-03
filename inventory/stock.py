@@ -11,4 +11,4 @@ def load_stock(path):
 
 def low_stock(items, threshold=5):
     """Return the items whose quantity is at or below the threshold, in file order."""
-    return [i for i in items if i["qty"] < threshold]
+    return [i for i in items if i["qty"] <= threshold]
