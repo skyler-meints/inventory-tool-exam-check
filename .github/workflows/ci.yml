@@ -10,7 +10,6 @@ jobs:
     steps:
       - name: Check out the code
         uses: actions/checkout@v4
-        run: echo "checked out"
 
       - name: Run the unit tests
         run: python3 -m unittest discover -s tests -v
