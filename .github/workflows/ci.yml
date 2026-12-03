@@ -15,7 +15,7 @@ jobs:
         run: python3 -m unittest discover -s tests -v
 
       - name: Print the stock report
-        run: bash scripts/stock-report.sh data/stocks.csv
+        run: bash scripts/stock-report.sh data/stock.csv
 
       - name: Build the image
         run: docker build -t inventory-tool .
